@@ -1,0 +1,11 @@
+###  Instalaciones a seguir
+
+1. lonar proyecto
+2. Instalar las dependencias
+```
+npm install
+o
+yarn 
+
+```
+3. Ejecutar ```npm start```
